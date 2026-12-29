@@ -98,3 +98,9 @@ The tests use fake data and a local server.
 ## How it works
 
 See [explain.md](explain.md).
+
+## Credits
+
+I designed and structured this project and wrote the first version of the header checker. The rest of the coding was done through Claude, Anthropic's AI model.
+
+Thank you for taking the time to look at it!
