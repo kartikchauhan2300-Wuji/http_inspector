@@ -1,0 +1,2 @@
+requests>=2.34,<3
+pytest>=9,<10

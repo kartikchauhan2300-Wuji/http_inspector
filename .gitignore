@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Editor
+.idea/
+
+# Saved reports can contain cookie values
+*.json
